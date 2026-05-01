@@ -21,18 +21,15 @@
       href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
-    />
+
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
-    <header>
+    <header class="header">
       <!--header top-->
 
       <div class="container">
-        <div class="header-wrapper">
+        <nav class="header-nav-menu">
           <a class="logo" href="./index.html"
             >Web<span class="logo-part-text">Studio</span></a
           >
@@ -47,21 +44,21 @@
               <a class="menu-item" href="">Contacts</a>
             </li>
           </ul>
-          <address class="header-contacts">
-            <ul class="header-contacts-list">
-              <li>
-                <a class="adress-item" href="mailto:info@devstudio.com"
-                  >info@devstudio.com</a
-                >
-              </li>
-              <li>
-                <a class="adress-item" href="tel:+110001111111"
-                  >+11 (000) 111-11-11</a
-                >
-              </li>
-            </ul>
-          </address>
-        </div>
+        </nav>
+        <address class="header-contacts">
+          <ul class="header-contacts-list">
+            <li>
+              <a class="adress-item" href="mailto:info@devstudio.com"
+                >info@devstudio.com</a
+              >
+            </li>
+            <li>
+              <a class="adress-item" href="tel:+110001111111"
+                >+11 (000) 111-11-11</a
+              >
+            </li>
+          </ul>
+        </address>
       </div>
     </header>
     <main>
@@ -87,14 +84,14 @@
                 the perfect and creative solution.
               </p>
             </li>
-            <li>
+            <li class="values-list-item">
               <h3 class="values-item-title">Punctuality</h3>
               <p class="value-text">
                 Bring the key message to the brand's audience for the best price
                 within the shortest possible time.
               </p>
             </li>
-            <li>
+            <li class="values-list-item">
               <h3 class="values-item-title">Diligence</h3>
 
               <p class="value-text">
@@ -102,7 +99,7 @@
                 opportunities and minimize risk.
               </p>
             </li>
-            <li>
+            <li class="values-list-item">
               <h3 class="values-item-title">Technologies</h3>
 
               <p class="value-text">
@@ -127,8 +124,10 @@
                 width="264"
               />
 
-              <h3 class="team-item-title">Mark Guerrero</h3>
-              <p class="team-item-text">Product Designer</p>
+              <div class="our-team-text">
+                <h3 class="team-item-title">Mark Guerrero</h3>
+                <p class="team-item-text">Product Designer</p>
+              </div>
             </li>
 
             <li class="team-item">
@@ -138,9 +137,10 @@
                 alt="Tom Ford, Frontend Developer"
                 width="264"
               />
-
-              <h3 class="team-item-title">Tom Ford</h3>
-              <p class="team-item-text">Frontend Developer</p>
+              <div class="our-team-text">
+                <h3 class="team-item-title">Tom Ford</h3>
+                <p class="team-item-text">Frontend Developer</p>
+              </div>
             </li>
 
             <li class="team-item">
@@ -150,9 +150,10 @@
                 alt="Camila Garcia, Marketing"
                 width="264"
               />
-
-              <h3 class="team-item-title">Camila Garcia</h3>
-              <p class="team-item-text">Marketing</p>
+              <div class="our-team-text">
+                <h3 class="team-item-title">Camila Garcia</h3>
+                <p class="team-item-text">Marketing</p>
+              </div>
             </li>
 
             <li class="team-item">
@@ -162,9 +163,10 @@
                 alt="Daniel Wilson, UI Designer"
                 width="264"
               />
-
-              <h3 class="team-item-title">Daniel Wilson</h3>
-              <p class="team-item-text">UI Designer</p>
+              <div class="our-team-text">
+                <h3 class="team-item-title">Daniel Wilson</h3>
+                <p class="team-item-text">UI Designer</p>
+              </div>
             </li>
           </ul>
         </div>
@@ -174,7 +176,7 @@
         <div class="container">
           <h2 class="our-portfolio-title">Our Portfolio</h2>
           <ul class="our-portfolio-list">
-            <li>
+            <li class="our-portfolio-list-item">
               <img
                 class="portfolio-item-image"
                 src="./images/project1.jpg"
@@ -186,7 +188,7 @@
                 <p class="portfolio-item-text">App</p>
               </div>
             </li>
-            <li>
+            <li class="our-portfolio-list-item">
               <img
                 class="portfolio-item-image"
                 src="./images/project2.jpg"
@@ -198,7 +200,7 @@
                 <p class="portfolio-item-text">Marketing</p>
               </div>
             </li>
-            <li>
+            <li class="our-portfolio-list-item">
               <img
                 class="portfolio-item-image"
                 src="./images/project3.jpg"
@@ -210,7 +212,7 @@
                 <p class="portfolio-item-text">App</p>
               </div>
             </li>
-            <li>
+            <li class="our-portfolio-list-item">
               <img
                 class="portfolio-item-image"
                 src="./images/project4.jpg"
@@ -222,7 +224,7 @@
                 <p class="portfolio-item-text">Marketing</p>
               </div>
             </li>
-            <li>
+            <li class="our-portfolio-list-item">
               <img
                 class="portfolio-item-image"
                 src="./images/project5.jpg"
@@ -234,7 +236,7 @@
                 <p class="portfolio-item-text">Design</p>
               </div>
             </li>
-            <li>
+            <li class="our-portfolio-list-item">
               <img
                 class="portfolio-item-image"
                 src="./images/project6.jpg"
